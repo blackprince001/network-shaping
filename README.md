@@ -102,3 +102,15 @@ uv run python main.py test
 | **Curriculum Training** | Progressively builds agent capability from basic to real-world. |
 | **Mock Simulator** | Enables rapid iteration without 30-min ns-3 compilation overhead. |
 | **Unified CLI** | Single `main.py` entrypoint — no scattered scripts to remember. |
+
+## Licence
+
+You may use and change this, at work too. You may not offer other people a product that competes with it, even a free one. [LICENSE](LICENSE) has the full terms (PolyForm Perimeter 1.0.1).
+
+If you pass on a copy, changed or not, keep the licence and its Required Notice line. If you're using it, or want to do something the licence doesn't allow, [open an issue](https://github.com/blackprince001/network-shaping/issues). I'd like to know.
+
+Some parts have their own terms:
+
+- The ns-3 module in `ns-3.36/contrib/network-shaping/` is under GPL-2.0, like ns-3 itself. Its licence is in that folder.
+- The traffic data in `cloudflare_hourly.json` and `data/traffic/` is from [Cloudflare Radar](https://radar.cloudflare.com/), under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+- The paper in `paper/` is under CC BY-NC 4.0 too.
